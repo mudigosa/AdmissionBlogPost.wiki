@@ -11,17 +11,23 @@ I visualized a linear graph which clears explains that better GRE Score, TOEFL S
 
 ## **Questions**
 a) What are the top 100 students with highest number of TOEFL Scores ?
-  Top 100 students with highest TOEFL Scores are displayed using pandas code. 
+  Top 100 students with highest TOEFL Scores are displayed using pandas code.
+ 
 b) What are the top 100 students with highest number of GRE ?
 Top 100 students with highest GRE Scores are displayed using pandas code. 
+
 c) GRE SCORES that have highest chances of admission ?
 Bar Chart is visualized with chance of admission on x-axis and GRE Score on Y Axis which displays top GRE scores that have high chances of admission 
+
 d) University Ratings that have highest chances of admission ?
 Bar Chart is visualized with chance of admission on x-axis and University Ratings on Y Axis which displays top University Rating  that have high chances of admission 
+
 e) Chance of Admit with Average GRE Scores
 Average GRE Score of students along with chance of admit are displayed using pandas code. 
+
 f) University Rating with Average GRE Scores
 Average GRE Score of students along with University Rating are displayed using pandas code. 
+
 g) Rank Chance of Admit based on percentiles of GRE Score,CGPA,TOEL SCORE,SOP,LOR,RESEARCH
 Linear Regression model algorithm is applied on data and patterns are observed using heat map visualization. These show clearly the parameters that affect the chances of admission.
 
